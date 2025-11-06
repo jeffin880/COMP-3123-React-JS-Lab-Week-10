@@ -1,38 +1,67 @@
-.App {
-  text-align: center;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #0b1220;
+  color: #e6edf3;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app {
+  max-width: 760px;
+  margin: 40px auto 80px;
+  padding: 0 16px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 { font-size: 28px; margin-bottom: 20px; font-weight: 700; }
+h2 { margin-top: 28px; font-size: 22px; }
+
+.card {
+  background: #111a2b;
+  border: 1px solid #233054;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.row {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.row.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+label { font-size: 14px; color: #a9b6cc; }
+
+input, select {
+  background: #0f1726;
+  color: #e6edf3;
+  border: 1px solid #31426f;
+  padding: 10px 12px;
+  border-radius: 10px;
+  outline: none;
+}
+
+input::placeholder { color: #8a96aa; }
+
+button {
+  margin-top: 6px;
+  background: #3772ff;
   color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
-}
+button:hover { filter: brightness(1.05); }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.output p { margin: 6px 0; line-height: 1.5; }
